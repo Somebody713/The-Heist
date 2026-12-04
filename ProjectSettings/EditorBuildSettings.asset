@@ -6,8 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Heist/Heist.unity
+    path: Assets/Scenes/Heist.unity
     guid: 3f1438a1e6ccfd6488adcfb9ae4bb44b
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  m_UseUCBPForAssetBundles: 0
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 62d420e6f8fe25e4ebe50ff1e4e21a3c, type: 3}
